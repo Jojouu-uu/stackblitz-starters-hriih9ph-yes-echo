@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="theme-color" content="#090910">
+        <title>ECHO - Your World. Your Voice.</title>
+          <link rel="stylesheet" href="style.css">
+          </head>
+          <body>
+
+            <header class="topbar">
+                <h1>ECHO<span>.</span></h1>
+                    <div class="header-icons">🔔　👤</div>
+                      </header>
+
+                        <main>
+                            <section class="welcome">
+                                  <p class="muted">WELCOME TO YOUR WORLD</p>
+                                        <h2>What's echoing<br>in your mind?</h2>
+                                            </section>
+
+                                                <section class="daily">
+                                                      <p>✦ DAILY ECHO</p>
+                                                            <h2>What if your dreams are memories from another reality?</h2>
+                                                                  <p class="muted">Today's question. Everyone has a theory.</p>
+                                                                        <button onclick="answerDaily()">Share your thoughts →</button>
+                                                                            </section>
+
+                                                                                <section class="create">
+                                                                                      <h3>Start an Echo</h3>
+                                                                                            <textarea id="postInput" placeholder="What's on your mind?"></textarea>
+                                                                                                  <button onclick="createPost()">POST ECHO +</button>
+                                                                                                      </section>
+
+                                                                                                          <section class="feed">
+                                                                                                                <h3>Discover</h3>
+                                                                                                                      <div id="posts">
+                                                                                                                              <article class="post">
+                                                                                                                                        <p class="muted">@unknown · 2 min ago</p>
+                                                                                                                                                  <h3>What if deja vu is actually a glitch in reality?</h3>
+                                                                                                                                                            <button onclick="likePost(this)">♡ <span>24</span></button>
+                                                                                                                                                                    </article>
+
+                                                                                                                                                                            <article class="post">
+                                                                                                                                                                                      <p class="muted">@mindwave · 8 min ago</p>
+                                                                                                                                                                                                <h3>What's one question you wish humanity could answer?</h3>
+                                                                                                                                                                                                          <button onclick="likePost(this)">♡ <span>16</span></button>
+                                                                                                                                                                                                                  </article>
+                                                                                                                                                                                                                        </div>
+                                                                                                                                                                                                                            </section>
+                                                                                                                                                                                                                              </main>
+
+                                                                                                                                                                                                                                <nav class="bottom-nav">
+                                                                                                                                                                                                                                    <span>⌂<small>Home</small></span>
+                                                                                                                                                                                                                                        <span>⌕<small>Explore</small></span>
+                                                                                                                                                                                                                                            <span>＋<small>Create</small></span>
+                                                                                                                                                                                                                                                <span>♡<small>Activity</small></span>
+                                                                                                                                                                                                                                                    <span>◉<small>Profile</small></span>
+                                                                                                                                                                                                                                                      </nav>
+
+                                                                                                                                                                                                                                                        <script src="script.js"></script>
+                                                                                                                                                                                                                                                        </body>
+                                                                                                                                                                                                                                                        </html>
